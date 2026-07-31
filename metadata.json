@@ -1,0 +1,6 @@
+{
+  "name": "SEOScope",
+  "description": "AI-Powered SEO Audit & Website Optimization Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
