@@ -36,17 +36,17 @@ export const Header: React.FC<HeaderProps> = ({
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Brand Logo */}
-          <div className="flex items-center space-x-3 cursor-pointer" onClick={() => setCurrentView('landing')}>
-            <div className="w-9 h-9 rounded-xl bg-blue-600 flex items-center justify-center font-black text-white italic text-lg shadow-md shadow-blue-500/20">
+          <div className="flex items-center space-x-2 sm:space-x-3 cursor-pointer" onClick={() => setCurrentView('landing')}>
+            <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-blue-600 flex items-center justify-center font-black text-white italic text-base sm:text-lg shadow-md shadow-blue-500/20">
               S
             </div>
             <div>
-              <div className="flex items-center space-x-1.5">
-                <span className="font-black text-xl tracking-tight text-slate-900 dark:text-white">
+              <div className="flex items-center space-x-1 sm:space-x-1.5">
+                <span className="font-black text-lg sm:text-xl tracking-tight text-slate-900 dark:text-white">
                   SEOScope<span className="text-blue-600 dark:text-blue-500">.AI</span>
                 </span>
-                <span className="px-1.5 py-0.5 text-[10px] font-bold tracking-wider uppercase rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 border border-blue-200 dark:border-blue-800/60">
-                  FRANÇAIS
+                <span className="px-1 py-0.5 text-[8px] sm:text-[10px] font-bold tracking-wider uppercase rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 border border-blue-200 dark:border-blue-800/60">
+                  FR
                 </span>
               </div>
               <p className="text-[10px] text-slate-500 dark:text-zinc-400 hidden sm:block font-medium">Moteur IA d'Audit & Intelligence SEO</p>
@@ -121,28 +121,6 @@ export const Header: React.FC<HeaderProps> = ({
               <ChevronDown className="w-3.5 h-3.5 text-slate-400 dark:text-zinc-400" />
             </button>
           </div>
-        </div>
-
-        {/* Mobile Navigation Tabs */}
-        <div className="md:hidden flex items-center justify-between py-2 border-t border-slate-200 dark:border-zinc-800 overflow-x-auto space-x-1 scrollbar-none">
-          {navItems.map((item) => {
-            const Icon = item.icon;
-            const isActive = currentView === item.id;
-            return (
-              <button
-                key={item.id}
-                onClick={() => setCurrentView(item.id)}
-                className={`flex items-center space-x-1 px-3 py-1 text-xs font-semibold rounded-full whitespace-nowrap transition-all ${
-                  isActive
-                    ? 'bg-blue-600 text-white shadow-xs'
-                    : 'text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-white'
-                }`}
-              >
-                <Icon className="w-3.5 h-3.5" />
-                <span>{item.label}</span>
-              </button>
-            );
-          })}
         </div>
       </div>
     </header>

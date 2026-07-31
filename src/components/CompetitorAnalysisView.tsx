@@ -40,7 +40,7 @@ export const CompetitorAnalysisView: React.FC<CompetitorAnalysisViewProps> = ({
     <div className="space-y-6">
       
       {/* Header & Competitor URL Input */}
-      <div className="p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 space-y-4 shadow-sm">
+      <div className="p-6 rounded-2xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 space-y-4 shadow-sm">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div>
             <div className="flex items-center space-x-2 text-blue-600 dark:text-blue-400 font-bold text-sm">
@@ -75,7 +75,7 @@ export const CompetitorAnalysisView: React.FC<CompetitorAnalysisViewProps> = ({
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
         
         {/* Score Bar Chart */}
-        <div className="lg:col-span-6 p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 space-y-4 shadow-sm">
+        <div className="lg:col-span-6 p-6 rounded-2xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 space-y-4 shadow-sm">
           <h4 className="text-sm font-bold text-slate-900 dark:text-white flex items-center space-x-2">
             <TrendingUp className="w-4 h-4 text-blue-600 dark:text-blue-400" />
             <span>SEO Health Score Comparison</span>
@@ -100,7 +100,7 @@ export const CompetitorAnalysisView: React.FC<CompetitorAnalysisViewProps> = ({
           <h4 className="text-sm font-bold text-slate-900 dark:text-white">Tracked Competitor Profiles</h4>
 
           {competitors.map((comp, idx) => (
-            <div key={idx} className="p-4 rounded-xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 flex items-center justify-between shadow-xs">
+            <div key={idx} className="p-4 rounded-xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 flex items-center justify-between shadow-xs">
               <div className="space-y-1">
                 <p className="text-sm font-bold text-slate-900 dark:text-white">{comp.domain}</p>
                 <div className="flex items-center space-x-3 text-xs text-slate-500 dark:text-zinc-400 font-medium">
@@ -122,7 +122,7 @@ export const CompetitorAnalysisView: React.FC<CompetitorAnalysisViewProps> = ({
       {/* Competitor Strengths vs Weaknesses Breakdown */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         {competitors.map((comp, idx) => (
-          <div key={idx} className="p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 space-y-4 shadow-sm">
+          <div key={idx} className="p-6 rounded-2xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 space-y-4 shadow-sm">
             <div className="flex items-center justify-between border-b border-slate-200 dark:border-zinc-800 pb-3">
               <h4 className="text-sm font-bold text-slate-900 dark:text-white">{comp.domain} SEO Profile</h4>
               <span className="px-2.5 py-1 text-[10px] font-bold rounded-lg bg-blue-50 dark:bg-blue-500/10 text-blue-600 dark:text-blue-400 border border-blue-200 dark:border-blue-500/20">

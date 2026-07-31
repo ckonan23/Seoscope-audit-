@@ -34,7 +34,7 @@ export const AuditOverviewView: React.FC<AuditOverviewViewProps> = ({
     <div className="space-y-8">
       
       {/* Top Domain Action Bar */}
-      <div className="flex flex-col md:flex-row md:items-center justify-between p-5 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 gap-4 shadow-sm">
+      <div className="flex flex-col md:flex-row md:items-center justify-between p-5 rounded-2xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 gap-4 shadow-sm">
         <div className="flex items-center space-x-3">
           <div className="w-12 h-12 rounded-xl bg-blue-600 p-0.5 shadow-md shadow-blue-500/20">
             <div className="w-full h-full bg-white dark:bg-black rounded-[10px] flex items-center justify-center">
@@ -59,10 +59,10 @@ export const AuditOverviewView: React.FC<AuditOverviewViewProps> = ({
           </div>
         </div>
 
-        <div className="flex items-center space-x-2 sm:space-x-3">
+        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 sm:gap-3 w-full md:w-auto">
           <button
             onClick={onRescan}
-            className="flex items-center space-x-1.5 px-3 py-2 text-xs font-bold rounded-xl bg-slate-100 dark:bg-zinc-800 hover:bg-slate-200 dark:hover:bg-zinc-700 text-slate-700 dark:text-zinc-200 border border-slate-200 dark:border-zinc-700 transition-all"
+            className="flex items-center justify-center space-x-1.5 px-3 py-3 sm:py-2 text-xs font-bold rounded-xl bg-slate-100 dark:bg-zinc-800 hover:bg-slate-200 dark:hover:bg-zinc-700 text-slate-700 dark:text-zinc-200 border border-slate-200 dark:border-zinc-700 transition-all active:scale-95"
           >
             <RefreshCw className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />
             <span>Re-Scan Domain</span>
@@ -70,7 +70,7 @@ export const AuditOverviewView: React.FC<AuditOverviewViewProps> = ({
 
           <button
             onClick={onGoToRecommendations}
-            className="flex items-center space-x-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-blue-600 hover:bg-blue-700 text-white shadow-sm shadow-blue-500/20 transition-all"
+            className="flex items-center justify-center space-x-1.5 px-3.5 py-3 sm:py-2 text-xs font-bold rounded-xl bg-blue-600 hover:bg-blue-700 text-white shadow-sm shadow-blue-500/20 transition-all active:scale-95"
           >
             <Sparkles className="w-3.5 h-3.5" />
             <span>View AI Fixes</span>
@@ -78,7 +78,7 @@ export const AuditOverviewView: React.FC<AuditOverviewViewProps> = ({
 
           <button
             onClick={onGoToReport}
-            className="flex items-center space-x-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-slate-900 dark:bg-zinc-800 hover:bg-slate-800 dark:hover:bg-zinc-700 text-white shadow-sm transition-all"
+            className="flex items-center justify-center space-x-1.5 px-3.5 py-3 sm:py-2 text-xs font-bold rounded-xl bg-slate-900 dark:bg-zinc-800 hover:bg-slate-800 dark:hover:bg-zinc-700 text-white shadow-sm transition-all active:scale-95"
           >
             <FileText className="w-3.5 h-3.5 text-blue-400" />
             <span>Executive PDF</span>
@@ -92,7 +92,7 @@ export const AuditOverviewView: React.FC<AuditOverviewViewProps> = ({
           <button
             key={tab.id}
             onClick={() => setActiveSubTab(tab.id)}
-            className={`px-4 py-2 text-xs font-bold rounded-xl whitespace-nowrap transition-all ${
+            className={`px-4 py-3 sm:py-2 text-xs font-bold rounded-xl whitespace-nowrap transition-all ${
               activeSubTab === tab.id
                 ? 'bg-blue-600 text-white shadow-xs'
                 : 'text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-zinc-800'
@@ -170,7 +170,7 @@ export const AuditOverviewView: React.FC<AuditOverviewViewProps> = ({
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
         
         {/* Executive Summary Card */}
-        <div className="lg:col-span-7 p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 space-y-4 shadow-sm">
+        <div className="lg:col-span-7 p-6 rounded-2xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 space-y-4 shadow-sm">
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-2 text-blue-600 dark:text-blue-400 font-bold text-sm">
               <Sparkles className="w-4 h-4" />
@@ -205,7 +205,7 @@ export const AuditOverviewView: React.FC<AuditOverviewViewProps> = ({
         </div>
 
         {/* AI Strategic Roadmap */}
-        <div className="lg:col-span-5 p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 space-y-4 shadow-sm">
+        <div className="lg:col-span-5 p-6 rounded-2xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 space-y-4 shadow-sm">
           <div className="flex items-center space-x-2 text-blue-600 dark:text-blue-400 font-bold text-sm">
             <ShieldCheck className="w-4 h-4" />
             <span>SEO Improvement Roadmap</span>

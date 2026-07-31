@@ -13,6 +13,7 @@ import { AnalyticsDashboardView } from './components/AnalyticsDashboardView';
 import { ReportGeneratorView } from './components/ReportGeneratorView';
 import { UserAccountModal } from './components/UserAccountModal';
 import { Footer } from './components/Footer';
+import { BottomNav } from './components/BottomNav';
 
 import { AuditReport, UserProfile, AuditHistoryItem } from './types/seo';
 import { generateAuditReport } from './utils/mockDataGenerator';
@@ -135,7 +136,7 @@ export default function App() {
   };
 
   return (
-    <div className={`min-h-screen ${darkMode ? 'bg-black text-white' : 'bg-slate-50 text-slate-900'} font-sans flex flex-col transition-colors`}>
+    <div className={`min-h-screen ${darkMode ? 'bg-black text-white' : 'bg-slate-50 text-slate-900'} font-sans flex flex-col transition-colors pb-16 md:pb-0`}>
       
       {/* Navbar Header */}
       <Header
@@ -314,6 +315,13 @@ export default function App() {
           </div>
         </div>
       )}
+
+      {/* Mobile Bottom Navigation Bar */}
+      <BottomNav
+        currentView={currentView}
+        setCurrentView={setCurrentView}
+        onOpenQuickScan={() => setIsQuickScanModalOpen(true)}
+      />
 
     </div>
   );

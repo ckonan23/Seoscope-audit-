@@ -12,8 +12,8 @@ export const ContentAnalysisView: React.FC<ContentAnalysisViewProps> = ({ conten
     <div className="space-y-6">
       
       {/* Overview Cards Row */}
-      <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
-        <div className="p-4 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 space-y-1 shadow-xs">
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
+        <div className="p-4 rounded-2xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 space-y-1 shadow-xs">
           <div className="flex items-center justify-between text-slate-500 dark:text-zinc-400 text-xs font-bold">
             <span>Content Score</span>
             <FileText className="w-4 h-4 text-blue-600 dark:text-blue-400" />
@@ -22,7 +22,7 @@ export const ContentAnalysisView: React.FC<ContentAnalysisViewProps> = ({ conten
           <p className="text-[10px] font-bold text-emerald-600 dark:text-emerald-400">High Quality Assessment</p>
         </div>
 
-        <div className="p-4 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 space-y-1 shadow-xs">
+        <div className="p-4 rounded-2xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 space-y-1 shadow-xs">
           <div className="flex items-center justify-between text-slate-500 dark:text-zinc-400 text-xs font-bold">
             <span>Readability</span>
             <BookOpen className="w-4 h-4 text-blue-600 dark:text-blue-400" />
@@ -31,7 +31,7 @@ export const ContentAnalysisView: React.FC<ContentAnalysisViewProps> = ({ conten
           <p className="text-[10px] font-medium text-slate-500 dark:text-zinc-400">Optimal for target persona</p>
         </div>
 
-        <div className="p-4 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 space-y-1 shadow-xs">
+        <div className="p-4 rounded-2xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 space-y-1 shadow-xs">
           <div className="flex items-center justify-between text-slate-500 dark:text-zinc-400 text-xs font-bold">
             <span>Word Count</span>
             <Type className="w-4 h-4 text-indigo-600 dark:text-indigo-400" />
@@ -40,7 +40,7 @@ export const ContentAnalysisView: React.FC<ContentAnalysisViewProps> = ({ conten
           <p className="text-[10px] font-medium text-slate-500 dark:text-zinc-400">Words on primary landing page</p>
         </div>
 
-        <div className="p-4 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 space-y-1 shadow-xs">
+        <div className="p-4 rounded-2xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 space-y-1 shadow-xs">
           <div className="flex items-center justify-between text-slate-500 dark:text-zinc-400 text-xs font-bold">
             <span>Search Intent</span>
             <Target className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
@@ -54,7 +54,7 @@ export const ContentAnalysisView: React.FC<ContentAnalysisViewProps> = ({ conten
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
         
         {/* Headings Hierarchy Tree */}
-        <div className="lg:col-span-7 p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 space-y-4 shadow-sm">
+        <div className="lg:col-span-7 p-6 rounded-2xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 space-y-4 shadow-sm">
           <div className="flex items-center justify-between border-b border-slate-200 dark:border-zinc-800 pb-3">
             <div>
               <h4 className="text-sm font-bold text-slate-900 dark:text-white">Heading Structure (H1 - H3)</h4>
@@ -85,7 +85,7 @@ export const ContentAnalysisView: React.FC<ContentAnalysisViewProps> = ({ conten
         </div>
 
         {/* Keyword Density Table */}
-        <div className="lg:col-span-5 p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 space-y-4 shadow-sm">
+        <div className="lg:col-span-5 p-6 rounded-2xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 space-y-4 shadow-sm">
           <h4 className="text-sm font-bold text-slate-900 dark:text-white">Top Keyword Frequency & Density</h4>
 
           <div className="overflow-x-auto">
@@ -116,7 +116,7 @@ export const ContentAnalysisView: React.FC<ContentAnalysisViewProps> = ({ conten
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
         
         {/* Missing Topics */}
-        <div className="lg:col-span-5 p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 space-y-4 shadow-sm">
+        <div className="lg:col-span-5 p-6 rounded-2xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 space-y-4 shadow-sm">
           <div className="flex items-center space-x-2 text-amber-600 dark:text-amber-400 font-bold text-sm">
             <Search className="w-4 h-4" />
             <span>Missing Topic Opportunities</span>
@@ -135,7 +135,7 @@ export const ContentAnalysisView: React.FC<ContentAnalysisViewProps> = ({ conten
         </div>
 
         {/* Content Action Plan */}
-        <div className="lg:col-span-7 p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 space-y-4 shadow-sm">
+        <div className="lg:col-span-7 p-6 rounded-2xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 space-y-4 shadow-sm">
           <div className="flex items-center space-x-2 text-blue-600 dark:text-blue-400 font-bold text-sm">
             <Sparkles className="w-4 h-4" />
             <span>AI Content Optimization Checklist</span>

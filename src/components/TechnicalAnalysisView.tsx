@@ -36,18 +36,18 @@ export const TechnicalAnalysisView: React.FC<TechnicalAnalysisViewProps> = ({ ch
     <div className="space-y-6">
       
       {/* Header & Filter Controls */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between p-4 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 shadow-sm gap-4">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between p-4 rounded-2xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 shadow-sm gap-4">
         <div>
           <h3 className="text-lg font-bold text-slate-900 dark:text-white">Technical SEO Analysis</h3>
           <p className="text-xs text-slate-500 dark:text-zinc-400 font-medium">Deep structural scan of {domain} headers, DOM elements, SSL, and crawlability.</p>
         </div>
 
         {/* Filters */}
-        <div className="flex flex-wrap items-center gap-2">
+        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 w-full sm:w-auto">
           <select
             value={selectedCategory}
             onChange={(e) => setSelectedCategory(e.target.value)}
-            className="bg-slate-50 dark:bg-black border border-slate-200 dark:border-zinc-800 text-slate-900 dark:text-zinc-200 text-xs rounded-xl px-3 py-2 font-bold focus:outline-none focus:border-blue-600"
+            className="w-full sm:w-auto bg-slate-50 dark:bg-black border border-slate-200 dark:border-zinc-800 text-slate-900 dark:text-zinc-200 text-xs rounded-xl px-3 py-3 sm:py-2 font-bold focus:outline-none focus:border-blue-600 cursor-pointer"
           >
             {categories.map((c) => (
               <option key={c.id} value={c.id}>{c.label}</option>
@@ -57,7 +57,7 @@ export const TechnicalAnalysisView: React.FC<TechnicalAnalysisViewProps> = ({ ch
           <select
             value={selectedStatus}
             onChange={(e) => setSelectedStatus(e.target.value)}
-            className="bg-slate-50 dark:bg-black border border-slate-200 dark:border-zinc-800 text-slate-900 dark:text-zinc-200 text-xs rounded-xl px-3 py-2 font-bold focus:outline-none focus:border-blue-600"
+            className="w-full sm:w-auto bg-slate-50 dark:bg-black border border-slate-200 dark:border-zinc-800 text-slate-900 dark:text-zinc-200 text-xs rounded-xl px-3 py-3 sm:py-2 font-bold focus:outline-none focus:border-blue-600 cursor-pointer"
           >
             <option value="all">All Statuses</option>
             <option value="failed">Failed Only</option>

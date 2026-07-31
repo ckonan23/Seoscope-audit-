@@ -37,19 +37,19 @@ export const AnalyticsDashboardView: React.FC<AnalyticsDashboardViewProps> = ({
       
       {/* Overview Stat Widgets */}
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-        <div className="p-5 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 space-y-1 shadow-xs">
+        <div className="p-5 rounded-2xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 space-y-1 shadow-xs">
           <p className="text-xs text-slate-500 dark:text-zinc-400 font-bold">Average SEO Health Score</p>
           <p className="text-3xl font-black text-slate-900 dark:text-white">{avgScore}<span className="text-sm font-normal text-slate-500 dark:text-zinc-500">/100</span></p>
           <p className="text-[10px] text-emerald-600 dark:text-emerald-400 font-bold">+8% over last 30 days</p>
         </div>
 
-        <div className="p-5 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 space-y-1 shadow-xs">
+        <div className="p-5 rounded-2xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 space-y-1 shadow-xs">
           <p className="text-xs text-slate-500 dark:text-zinc-400 font-bold">Total Websites Tracked</p>
           <p className="text-3xl font-black text-blue-600 dark:text-blue-400">{totalAudits}</p>
           <p className="text-[10px] text-slate-500 dark:text-zinc-400 font-medium">Stored locally & updated</p>
         </div>
 
-        <div className="p-5 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 space-y-1 shadow-xs">
+        <div className="p-5 rounded-2xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 space-y-1 shadow-xs">
           <p className="text-xs text-slate-500 dark:text-zinc-400 font-bold">Critical Issues Resolved</p>
           <p className="text-3xl font-black text-emerald-600 dark:text-emerald-400">71</p>
           <p className="text-[10px] text-emerald-600 dark:text-emerald-400 font-bold">92% resolution rate</p>
@@ -57,7 +57,7 @@ export const AnalyticsDashboardView: React.FC<AnalyticsDashboardViewProps> = ({
       </div>
 
       {/* SEO Health Progress Timeline Chart */}
-      <div className="p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 space-y-4 shadow-sm">
+      <div className="p-6 rounded-2xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 space-y-4 shadow-sm">
         <div className="flex items-center justify-between">
           <div className="flex items-center space-x-2 text-slate-900 dark:text-white font-bold text-sm">
             <TrendingUp className="w-4 h-4 text-blue-600 dark:text-blue-400" />
@@ -87,7 +87,7 @@ export const AnalyticsDashboardView: React.FC<AnalyticsDashboardViewProps> = ({
       </div>
 
       {/* Audit History Table */}
-      <div className="p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 space-y-4 shadow-sm">
+      <div className="p-6 rounded-2xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 space-y-4 shadow-sm">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <h4 className="text-sm font-bold text-slate-900 dark:text-white">Previous Website Audits</h4>
 

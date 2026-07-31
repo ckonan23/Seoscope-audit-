@@ -19,7 +19,7 @@ export const UxAnalysisView: React.FC<UxAnalysisViewProps> = ({ uxData, domain }
       
       {/* Device Performance Row */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <div className="p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 flex items-center justify-between shadow-xs">
+        <div className="p-6 rounded-2xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 flex items-center justify-between shadow-xs">
           <div className="space-y-1">
             <div className="flex items-center space-x-2 text-xs text-slate-500 dark:text-zinc-400 font-bold">
               <Smartphone className="w-4 h-4 text-blue-600 dark:text-blue-400" />
@@ -33,7 +33,7 @@ export const UxAnalysisView: React.FC<UxAnalysisViewProps> = ({ uxData, domain }
           </div>
         </div>
 
-        <div className="p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 flex items-center justify-between shadow-xs">
+        <div className="p-6 rounded-2xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 flex items-center justify-between shadow-xs">
           <div className="space-y-1">
             <div className="flex items-center space-x-2 text-xs text-slate-500 dark:text-zinc-400 font-bold">
               <Monitor className="w-4 h-4 text-indigo-600 dark:text-indigo-400" />
@@ -55,9 +55,9 @@ export const UxAnalysisView: React.FC<UxAnalysisViewProps> = ({ uxData, domain }
           <span>Core Web Vitals Lab Benchmarks (Google Chrome UX Report)</span>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
           
-          <div className="p-4 rounded-xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 space-y-2 shadow-xs">
+          <div className="p-4 rounded-xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 space-y-2 shadow-xs">
             <div className="flex items-center justify-between">
               <span className="text-xs font-bold text-slate-500 dark:text-zinc-400">LCP</span>
               {getCwvStatusBadge(uxData.coreWebVitals.lcp.status)}
@@ -66,7 +66,7 @@ export const UxAnalysisView: React.FC<UxAnalysisViewProps> = ({ uxData, domain }
             <p className="text-[10px] font-medium text-slate-500 dark:text-zinc-400">Largest Contentful Paint (Goal &lt; 2.5s)</p>
           </div>
 
-          <div className="p-4 rounded-xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 space-y-2 shadow-xs">
+          <div className="p-4 rounded-xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 space-y-2 shadow-xs">
             <div className="flex items-center justify-between">
               <span className="text-xs font-bold text-slate-500 dark:text-zinc-400">CLS</span>
               {getCwvStatusBadge(uxData.coreWebVitals.cls.status)}
@@ -75,7 +75,7 @@ export const UxAnalysisView: React.FC<UxAnalysisViewProps> = ({ uxData, domain }
             <p className="text-[10px] font-medium text-slate-500 dark:text-zinc-400">Cumulative Layout Shift (Goal &lt; 0.1)</p>
           </div>
 
-          <div className="p-4 rounded-xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 space-y-2 shadow-xs">
+          <div className="p-4 rounded-xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 space-y-2 shadow-xs">
             <div className="flex items-center justify-between">
               <span className="text-xs font-bold text-slate-500 dark:text-zinc-400">INP</span>
               {getCwvStatusBadge(uxData.coreWebVitals.inp.status)}
@@ -84,7 +84,7 @@ export const UxAnalysisView: React.FC<UxAnalysisViewProps> = ({ uxData, domain }
             <p className="text-[10px] font-medium text-slate-500 dark:text-zinc-400">Interaction to Next Paint (Goal &lt; 200ms)</p>
           </div>
 
-          <div className="p-4 rounded-xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 space-y-2 shadow-xs">
+          <div className="p-4 rounded-xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 space-y-2 shadow-xs">
             <div className="flex items-center justify-between">
               <span className="text-xs font-bold text-slate-500 dark:text-zinc-400">FCP</span>
               {getCwvStatusBadge(uxData.coreWebVitals.fcp.status)}
@@ -93,7 +93,7 @@ export const UxAnalysisView: React.FC<UxAnalysisViewProps> = ({ uxData, domain }
             <p className="text-[10px] font-medium text-slate-500 dark:text-zinc-400">First Contentful Paint (Goal &lt; 1.8s)</p>
           </div>
 
-          <div className="p-4 rounded-xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 space-y-2 shadow-xs">
+          <div className="p-4 rounded-xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 space-y-2 shadow-xs">
             <div className="flex items-center justify-between">
               <span className="text-xs font-bold text-slate-500 dark:text-zinc-400">TTFB</span>
               {getCwvStatusBadge(uxData.coreWebVitals.ttfb.status)}
@@ -108,7 +108,7 @@ export const UxAnalysisView: React.FC<UxAnalysisViewProps> = ({ uxData, domain }
       {/* UX Issues & Conversion Opportunities */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         
-        <div className="p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 space-y-4 shadow-sm">
+        <div className="p-6 rounded-2xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 space-y-4 shadow-sm">
           <div className="flex items-center space-x-2 text-rose-600 dark:text-rose-400 font-bold text-sm">
             <ShieldAlert className="w-4 h-4" />
             <span>User Experience & Mobile Defects</span>
@@ -123,7 +123,7 @@ export const UxAnalysisView: React.FC<UxAnalysisViewProps> = ({ uxData, domain }
           </div>
         </div>
 
-        <div className="p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 space-y-4 shadow-sm">
+        <div className="p-6 rounded-2xl bg-white dark:bg-black border border-slate-200 dark:border-zinc-800 space-y-4 shadow-sm">
           <div className="flex items-center space-x-2 text-emerald-600 dark:text-emerald-400 font-bold text-sm">
             <Zap className="w-4 h-4" />
             <span>Conversion Rate Optimization Opportunities</span>
